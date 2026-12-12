@@ -6,8 +6,6 @@ I'm a master's student at the Hong Kong University of Science and Technology (Gu
 
 - Empirical Asset Pricing
 - AI/ML 4 Finance
-- Financial Econometrics
-- Market Microstructure
 
 I'm happy to connect with others who share similar research interests.
 
